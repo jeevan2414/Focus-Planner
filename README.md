@@ -1,24 +1,5 @@
 # Focus Planner: build the Android app
 
-You need: Node.js (https://nodejs.org) and Android Studio (https://developer.android.com/studio).
-
-1. Open a terminal in this folder and run:
-   npm install @capacitor/core @capacitor/cli @capacitor/android @capacitor/local-notifications
-2. Create the Android project:
-   npx cap add android
-3. Open this file: android/app/src/main/AndroidManifest.xml
-   Inside the <manifest> tag (above <application>), add these two lines:
-   <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-   <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
-4. Copy the web app into the project:
-   npx cap sync
-5. Open Android Studio:
-   npx cap open android
-   Wait for Gradle to finish syncing (first time takes a few minutes).
-6. Get the app onto your phone:
-   - Easiest: turn on Developer options and USB debugging on your phone, plug it in, and press the green Run button in Android Studio.
-   - Or make an APK: Build > Build Bundle(s) / APK(s) > Build APK(s). Copy app-debug.apk to your phone and open it (allow "install unknown apps" when asked).
-
 ## On your phone, once installed
 - Allow notifications when asked.
 - Android 12 and later: Settings > Apps > Focus Planner > Alarms & reminders > Allow. Without this, alerts can arrive late.
